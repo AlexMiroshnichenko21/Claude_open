@@ -1,0 +1,23 @@
+# UDS.app subdomains collected via: site:*.uds.app -www -help -store -blog -learn
+# Total: 9
+# Collected: 2026-04-18
+
+## System subdomains
+c.uds.app
+docs.uds.app
+login.uds.app
+office.uds.app
+promo.uds.app
+static.uds.app
+
+## Business/company subdomains
+etys.uds.app
+maneken.uds.app
+taoshop.uds.app
+
+## Excluded by query (exist but filtered out)
+# blog.uds.app
+# help.uds.app
+# learn.uds.app
+# store.uds.app
+# www.uds.app
